@@ -1,0 +1,77 @@
+
+.header-div{
+    background-color: white;   
+    width: 1336px;
+    height: 178px;
+    margin: 80px auto;
+    text-align: center; 
+}
+.block {
+    width: 716px;
+    height: 92px;
+    text-align: center; 
+    margin: 0 auto; 
+}
+.ourtm{
+    font-family: Inter;
+    font-size: 16px;
+    text-align: center;
+    line-height: 26px;
+    font-weight: 600;
+    letter-spacing: 0px;
+    color: #282828;
+}
+.meet{
+    font-family: Inter;
+    font-size: 54px;
+    text-align: center;
+    margin-top: 4px;
+    line-height: 62px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    color: #282828;
+}
+.blockthere {
+    width: 760px;
+    height: 70px;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    margin: 16px auto;
+    font-size: 20px;
+    font-family: Inter;
+    line-height: 35px;
+    font-weight: 400;
+    letter-spacing: 0px;
+    color: #5F6980;
+}
+
+*{
+    box-sizing: border-box;
+}
+.main-div{
+    width: 1336px;
+    height: 908px;
+    margin: 48px auto;
+}
+
+.block1{
+    width: 1336px;
+    height: 430px;
+    display: flex;
+    justify-content: space-between;
+}
+.block2{
+    margin-top: 48px;
+    width: 1336px;
+    height: 430px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content{
+    width: 310px;
+    height: 430px;
+    border: 1px solid #EAECF0;
+}
